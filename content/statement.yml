@@ -4,7 +4,7 @@
 # filenames, so every cross-page `ref:` now points at "statement".
 
 title: "Section 5: BR-UK Statement | Using AI for Behavioural Research Effectively and Responsibly"
-description: "BR-UK is developing a living statement on using AI for behavioural research effectively and responsibly, now out for community consultation."
+description: "The published BR-UK statement sets out ethical standards, practical benefits and limitations, and recommendations for using AI in behavioural research effectively and responsibly."
 
 breadcrumb:
   - { ref: "home", label: "Home" }
@@ -22,9 +22,9 @@ body:
       - lede:
           font_size: "1.1rem"
           text: |
-            BR-UK is developing a living statement addressing ethical standards, practical
-            benefits and limitations, and recommendations for people doing, using, funding,
-            or commissioning behavioural research. It is informed by AI-assisted evidence
+            The BR-UK statement sets out ethical standards, practical benefits and
+            limitations, and recommendations for people doing, using, funding, or
+            commissioning behavioural research. It was informed by AI-assisted evidence
             review, expert consultation and community engagement.
       - markdown: |
           The first version of the BR-UK AI statement has been published on
