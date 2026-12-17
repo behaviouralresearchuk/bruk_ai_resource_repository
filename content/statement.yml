@@ -27,15 +27,13 @@ body:
             or commissioning behavioural research. It is informed by AI-assisted evidence
             review, expert consultation and community engagement.
       - markdown: |
-          We are currently conducting consultations with the wider behavioural research
-          community to gather feedback on a draft of the statement before publication.
-
-          The first version will be published on **Wellcome Open Research** later this year.
+          The first version of the BR-UK AI statement has been published on
+          **Wellcome Open Research**.
       - subpage_list:
           style: "grid-template-columns: 1fr"
           items:
-            - href: "https://osf.io/ep6jw/overview"
-              title: "View the draft for consultation on the Open Science Framework"
+            - href: "https://wellcomeopenresearch.org/articles/11-923"
+              title: "Read the published statement on Wellcome Open Research"
             - href: "https://www.youtube.com/watch?v=QX8TcxM_uc8"
               title: "Watch the consultation session (YouTube, with adverts)"
             - href: "https://media.ed.ac.uk/media/Statement%20on%20use%20of%20AI%20in%20behavioural%20research%20-%20Community%20Session/1_sg9lwpic"
