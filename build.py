@@ -356,10 +356,11 @@ def _r_subpage_list(payload, current, pages, indent):
     else:
         items = payload.get("items", [])
         style = payload.get("style")
+        css_class = payload.get("class", "subpage-list")
     pad = " " * indent
     # When `style` requests a grid display, the original markup uses <div>, not <ul>
     is_div = bool(style and "display: grid" in style)
-    open_tag = f'{pad}<{"div" if is_div else "ul"} class="subpage-list"'
+    open_tag = f'{pad}<{"div" if is_div else "ul"} class="{css_class}"'
     if style:
         open_tag += f' style="{style}"'
     open_tag += ">"
